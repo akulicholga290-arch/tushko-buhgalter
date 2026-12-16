@@ -185,6 +185,7 @@ body {
 }
 
 .btn--email {
+  --label-x: 12;
   top: calc(var(--u) * 703);
   background: rgba(184, 196, 192, 0.6);
   color: var(--ink-soft);
@@ -193,14 +194,8 @@ body {
   cursor: pointer;
 }
 
-.btn--email .btn__icon--email {
-  display: none;
-}
-
 .btn__label--address {
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font: 500 calc(var(--u) * 15) / 1.15 "Manrope", sans-serif;
+  font: 500 calc(var(--u) * 14) / 1.15 "Manrope", sans-serif;
   letter-spacing: 0;
   white-space: nowrap;
 }
