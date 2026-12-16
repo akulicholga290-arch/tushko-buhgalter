@@ -185,10 +185,24 @@ body {
 }
 
 .btn--email {
-  --label-x: -26;
   top: calc(var(--u) * 703);
   background: rgba(184, 196, 192, 0.6);
   color: var(--ink-soft);
+  border: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn--email .btn__icon--email {
+  display: none;
+}
+
+.btn__label--address {
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font: 500 calc(var(--u) * 15) / 1.15 "Manrope", sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
 }
 
 .btn__icon--telegram {
@@ -219,29 +233,20 @@ body {
   --icon-h: 23;
 }
 
-.card__email-line {
+.card__copy-hint {
   left: calc(var(--u) * 44);
   top: calc(var(--u) * 748);
   width: calc(var(--u) * 343);
   margin: 0;
   font: 500 calc(var(--u) * 12) / 1.35 "Manrope", sans-serif;
   text-align: center;
-  z-index: 3;
-}
-
-.card__email-line a {
   color: #1e3f2c;
-  word-break: break-all;
-}
-
-.card__email-alt {
-  color: var(--muted);
-  font-weight: 400;
+  z-index: 3;
 }
 
 .card__vcf {
   left: calc(var(--u) * 44);
-  top: calc(var(--u) * 772);
+  top: calc(var(--u) * 768);
   width: calc(var(--u) * 343);
   font: 500 calc(var(--u) * 13) / 1.2 "Manrope", sans-serif;
   letter-spacing: calc(var(--u) * -0.4);
@@ -253,7 +258,7 @@ body {
 
 .card__slogan {
   left: calc(var(--u) * 44);
-  top: calc(var(--u) * 806);
+  top: calc(var(--u) * 802);
   width: calc(var(--u) * 343);
   font: 400 calc(var(--u) * 14) / 0.96 "Manrope", sans-serif;
   letter-spacing: calc(var(--u) * -0.56);

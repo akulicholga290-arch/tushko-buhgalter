@@ -18,7 +18,7 @@
       rel="canonical"
       href="https://akulicholga290-arch.github.io/tushko-buhgalter/vizitka.html"
     />
-    <link rel="stylesheet" href="vizitka.css?v=gmail2" />
+    <link rel="stylesheet" href="vizitka.css?v=addr1" />
   </head>
   <body>
     <main class="card">
@@ -43,21 +43,58 @@
           <span class="btn__icon btn__icon--phone" aria-hidden="true"></span>
           <span class="btn__label">Позвонить</span>
         </a>
-        <a class="btn btn--email" href="email.html" target="_blank" rel="noopener noreferrer">
+        <button type="button" class="btn btn--email" data-copy-email="tyshko.s@gmail.com">
           <span class="btn__icon btn__icon--email" aria-hidden="true"></span>
-          <span class="btn__label">Написать</span>
-        </a>
+          <span class="btn__label btn__label--address">tyshko.s@gmail.com</span>
+        </button>
         <a class="btn btn--site" href="index.html" target="_blank" rel="noopener noreferrer">
           <span class="btn__icon btn__icon--site" aria-hidden="true"></span>
           <span class="btn__label">Сайт</span>
         </a>
       </nav>
 
-      <p class="card__email-line">
-        <a href="email.html" target="_blank" rel="noopener noreferrer">tyshko.s@gmail.com</a>
-      </p>
+      <p class="card__copy-hint" id="copy-hint" hidden>Адрес скопирован — вставьте в почту</p>
       <a class="card__vcf" href="card-assets/svetlana-tushko.vcf" download>Сохранить контакт</a>
       <p class="card__slogan">«Занимайтесь бизнесом — налоговую беру на себя»</p>
     </main>
+    <script>
+      (function () {
+        var btn = document.querySelector("[data-copy-email]");
+        var hint = document.getElementById("copy-hint");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var address = btn.getAttribute("data-copy-email") || "";
+          function done() {
+            if (hint) {
+              hint.hidden = false;
+              window.setTimeout(function () {
+                hint.hidden = true;
+              }, 2800);
+            }
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(address).then(done).catch(fallback);
+          } else {
+            fallback();
+          }
+          function fallback() {
+            var area = document.createElement("textarea");
+            area.value = address;
+            area.setAttribute("readonly", "");
+            area.style.position = "fixed";
+            area.style.left = "-9999px";
+            document.body.appendChild(area);
+            area.select();
+            try {
+              document.execCommand("copy");
+              done();
+            } catch (e) {
+              window.prompt("Скопируйте адрес:", address);
+            }
+            document.body.removeChild(area);
+          }
+        });
+      })();
+    </script>
   </body>
 </html>
