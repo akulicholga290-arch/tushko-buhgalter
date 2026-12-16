@@ -198,10 +198,18 @@ body {
   padding: 0 calc(var(--u) * 12);
 }
 
-.btn--email .btn__icon--email {
-  position: static;
+.btn__email-icon {
+  display: flex;
   flex-shrink: 0;
-  transform: none;
+  width: calc(var(--u) * 32);
+  height: calc(var(--u) * 23);
+  color: var(--ink);
+}
+
+.btn__email-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .btn--email .btn__label--address {
