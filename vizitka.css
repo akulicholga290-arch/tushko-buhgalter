@@ -191,25 +191,24 @@ body {
   border: none;
   font: inherit;
   cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: calc(var(--u) * 10);
-  padding: 0 calc(var(--u) * 12);
 }
 
 .btn--email .btn__icon--email {
-  position: static;
-  flex-shrink: 0;
+  --icon-x: 28;
   transform: none;
 }
 
 .btn--email .btn__label--address {
-  position: static;
-  transform: none;
-  font: 500 calc(var(--u) * 14) / 1.15 "Manrope", sans-serif;
+  left: calc(var(--u) * 70);
+  right: calc(var(--u) * 10);
+  top: 50%;
+  transform: translateY(-50%);
+  font: 500 calc(var(--u) * 13.5) / 1.15 "Manrope", sans-serif;
   letter-spacing: 0;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
 }
 
 .btn__icon--telegram {
