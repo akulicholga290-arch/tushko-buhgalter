@@ -1,0 +1,240 @@
+:root {
+  --ink: #243e36;
+  --ink-soft: #274038;
+  --mint: #d4e5d4;
+  --muted: #66746b;
+  --page-bg: #e9f0ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--page-bg);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+/* Макет Figma 420 × 829: все размеры в --u, поэтому карточка масштабируется под ширину экрана. */
+.card {
+  --u: calc(min(100vw, 420px) / 420);
+  position: relative;
+  width: calc(var(--u) * 420);
+  height: calc(var(--u) * 829);
+  overflow: hidden;
+  background: #fff;
+  color: var(--ink);
+}
+
+.card > * {
+  position: absolute;
+  margin: 0;
+}
+
+.card__bg {
+  left: calc(var(--u) * -102.93);
+  top: calc(var(--u) * -58.45);
+  width: calc(var(--u) * 734.625);
+  height: calc(var(--u) * 986.977);
+  background: url("card-assets/bg-hex.png") center / cover no-repeat;
+  transform: rotate(173.52deg);
+}
+
+.card__veil {
+  inset: 0;
+  background: rgba(212, 229, 212, 0.5);
+}
+
+.card__portrait {
+  left: calc(var(--u) * -58);
+  top: calc(var(--u) * 67);
+  width: calc(var(--u) * 450);
+  height: calc(var(--u) * 809);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.card__portrait img {
+  position: absolute;
+  left: -15.71%;
+  top: 0;
+  width: 167.14%;
+  height: 92.98%;
+  max-width: none;
+}
+
+.card__logo {
+  left: calc(var(--u) * 33);
+  top: calc(var(--u) * 8);
+  width: calc(var(--u) * 50);
+  height: calc(var(--u) * 50);
+}
+
+.card__unp {
+  left: calc(var(--u) * 303);
+  top: calc(var(--u) * 14);
+  font: 400 calc(var(--u) * 11) / 1.4 "Inter", sans-serif;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.card__name {
+  left: calc(var(--u) * 40);
+  top: calc(var(--u) * 58);
+  font: 600 calc(var(--u) * 38) / 0.85 "Cormorant Garamond", serif;
+  letter-spacing: calc(var(--u) * -1.4);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.card__role {
+  left: calc(var(--u) * 39);
+  top: calc(var(--u) * 137);
+  font: 400 calc(var(--u) * 16) / 1.17 "Manrope", sans-serif;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.card__links {
+  inset: 0;
+  pointer-events: none;
+}
+
+.btn {
+  --label-x: 0;
+  --icon-x: 82;
+  --icon-y: 0;
+  --icon-w: 30;
+  --icon-h: 30;
+  position: absolute;
+  left: calc(var(--u) * 43);
+  width: calc(var(--u) * 340);
+  height: calc(var(--u) * 49);
+  overflow: hidden;
+  border-radius: calc(var(--u) * 15);
+  backdrop-filter: blur(4.9px);
+  -webkit-backdrop-filter: blur(4.9px);
+  text-decoration: none;
+  pointer-events: auto;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.btn:hover {
+  filter: brightness(1.06);
+}
+
+.btn:active {
+  transform: scale(0.985);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.btn__label {
+  position: absolute;
+  left: calc(50% + var(--u) * var(--label-x));
+  top: 50%;
+  transform: translateY(-50%);
+  font: 600 calc(var(--u) * 24) / 0.96 "Cormorant Garamond", serif;
+  letter-spacing: calc(var(--u) * -0.96);
+  white-space: nowrap;
+}
+
+/* Иконки — PNG-силуэты из Figma как маска: цвет берётся из цвета текста кнопки (currentColor). */
+.btn__icon {
+  position: absolute;
+  left: calc(var(--u) * var(--icon-x));
+  top: calc(var(--u) * var(--icon-y));
+  width: calc(var(--u) * var(--icon-w));
+  height: calc(var(--u) * var(--icon-h));
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+.btn--telegram {
+  --label-x: -38.68;
+  top: calc(var(--u) * 511);
+  left: calc(var(--u) * 42);
+  background: rgba(30, 63, 44, 0.6);
+  color: var(--mint);
+}
+
+.btn--phone {
+  --label-x: -50;
+  top: calc(var(--u) * 575);
+  background: rgba(97, 136, 114, 0.6);
+  color: var(--mint);
+}
+
+.btn--site {
+  --label-x: -21;
+  top: calc(var(--u) * 639);
+  background: rgba(148, 179, 169, 0.6);
+  color: var(--ink-soft);
+}
+
+.btn--email {
+  --label-x: -26;
+  top: calc(var(--u) * 703);
+  background: rgba(184, 196, 192, 0.6);
+  color: var(--ink-soft);
+}
+
+.btn__icon--telegram {
+  --icon: url("card-assets/icon-telegram.png");
+  --icon-x: 83;
+  --icon-y: 13;
+  --icon-w: 32;
+  --icon-h: 27;
+}
+
+.btn__icon--phone {
+  --icon: url("card-assets/icon-phone.png");
+  --icon-y: 9;
+  transform: scaleX(-1);
+}
+
+.btn__icon--site {
+  --icon: url("card-assets/icon-site.png");
+  --icon-y: 11;
+  --icon-w: 26;
+  --icon-h: 26;
+}
+
+.btn__icon--email {
+  --icon: url("card-assets/icon-email.png");
+  --icon-y: 13;
+  --icon-w: 32;
+  --icon-h: 23;
+}
+
+.card__vcf {
+  left: calc(var(--u) * 44);
+  top: calc(var(--u) * 758);
+  width: calc(var(--u) * 343);
+  font: 500 calc(var(--u) * 13) / 1.2 "Manrope", sans-serif;
+  letter-spacing: calc(var(--u) * -0.4);
+  color: #1e3f2c;
+  text-align: center;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.card__slogan {
+  left: calc(var(--u) * 44);
+  top: calc(var(--u) * 792);
+  width: calc(var(--u) * 343);
+  font: 400 calc(var(--u) * 14) / 0.96 "Manrope", sans-serif;
+  letter-spacing: calc(var(--u) * -0.56);
+  color: var(--ink);
+}

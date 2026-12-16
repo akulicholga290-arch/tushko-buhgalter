@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Светлана Тушко — бухгалтер для ИП и малого бизнеса</title>
+    <meta
+      name="description"
+      content="Бухгалтер для ИП и малого бизнеса. Вы занимаетесь своим делом — я закрываю вопросы с цифрами и налоговой."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="assets/hero-bg.webp" type="image/webp" fetchpriority="high" />
+    <link rel="canonical" href="https://akulicholga290-arch.github.io/tushko-buhgalter/" />
+    <link rel="stylesheet" href="styles.css?v=pill-label-fix" />
+  </head>
+  <body>
+    <main>
+    <section class="hero">
+      <picture class="hero__bg-wrap">
+        <source type="image/webp" srcset="assets/hero-bg.webp" />
+        <img
+          class="hero__bg"
+          src="assets/hero-bg.jpg"
+          alt=""
+          width="1024"
+          height="1024"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </picture>
+
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <header class="header">
+        <a class="brand" href="#top">
+          <span class="brand__badge">
+            <picture>
+              <source type="image/webp" srcset="assets/logo.webp" />
+              <img class="brand__logo" src="assets/logo-100.png" alt="" width="50" height="50" decoding="async" />
+            </picture>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Светлана Тушко</span>
+            <span class="brand__role">
+              Бухгалтер
+              <img class="dot" src="assets/dot-gold.svg" alt="" width="3" height="3" />
+              РБ
+            </span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Разделы">
+          <a href="#situation">Ситуация</a>
+          <a href="#principles">Принципы</a>
+          <a href="#start">Как начнем</a>
+          <a href="#faq">Вопросы</a>
+        </nav>
+
+        <a class="pill pill--header" href="https://t.me/tyshkos">
+          <span class="pill__label pill__label--full">написать в телеграм</span>
+          <span class="pill__label pill__label--short">telegram</span>
+        </a>
+      </header>
+
+      <div class="hero__foot">
+        <div class="intro">
+          <h1 class="intro__title">Бухгалтер для ИП и малого бизнеса</h1>
+          <p class="intro__lead">
+            Вы занимаетесь своим делом — я закрываю вопросы с цифрами и налоговой. Без горящих
+            дедлайнов, внезапных доплат и сложных терминов. Всегда на связи и по делу
+          </p>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn--gold" href="https://t.me/tyshkos">обсудим задачу в telegram</a>
+          <a class="btn btn--green" href="#situation">выбрать свою ситуацию</a>
+        </div>
+      </div>
+
+      <ul class="facts">
+        <li>С 2017 года</li>
+        <li>УНП 192815050</li>
+        <li>Ответ в тот же день</li>
+        <li>Цена после оценки объёма до старта</li>
+      </ul>
+    </section>
+
+    <div class="situation-band">
+    <section class="situation" id="situation" aria-labelledby="situation-title">
+      <div class="situation__inner">
+        <h2 class="situation__title" id="situation-title">Выберите вашу ситуацию</h2>
+        <p class="situation__lead">
+          Нажмите на нужный пункт — сразу откроется разбор, как именно я помогу.
+        </p>
+
+        <div class="situation__grid">
+          <div class="tabs" role="tablist" aria-label="Ситуации" aria-orientation="vertical">
+            <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" type="button">
+              <span class="tab__num">01</span>
+              <span class="tab__text">
+                <span class="tab__title">Восстановление и «после ошибок»</span>
+                <span class="tab__sub">Пропал бухгалтер, письмо из ИМНС, хаос в документах</span>
+              </span>
+            </button>
+            <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1" type="button">
+              <span class="tab__num">02</span>
+              <span class="tab__text">
+                <span class="tab__title">Маркетплейсы WB / OZON</span>
+                <span class="tab__sub">Сверки отчётов с выпиской, комиссии и возвраты</span>
+              </span>
+            </button>
+            <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1" type="button">
+              <span class="tab__num">03</span>
+              <span class="tab__text">
+                <span class="tab__title">Реформа ИП, ОКЭД и переход</span>
+                <span class="tab__sub">Ясный пошаговый план вместо споров в чатах</span>
+              </span>
+            </button>
+            <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1" type="button">
+              <span class="tab__num">04</span>
+              <span class="tab__text">
+                <span class="tab__title">Бизнес с наймом, IT / ПВТ и ВЭД</span>
+                <span class="tab__sub">ООО, ЧУП, кадры, Upwork и валютные операции</span>
+              </span>
+            </button>
+            <button class="tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1" type="button">
+              <span class="tab__num">05</span>
+              <span class="tab__text">
+                <span class="tab__title">Разовая задача или вопрос</span>
+                <span class="tab__sub">Консультация или проверка без годового ведения</span>
+              </span>
+            </button>
+          </div>
+
+          <!-- EDIT: тексты ситуаций 02–05 — черновик, поправь под себя -->
+          <div class="panels">
+            <article class="panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+              <header class="panel__head">
+                <span class="panel__num">01</span>
+                <span class="badge">Разбор ситуации</span>
+              </header>
+              <h3 class="panel__title">Восстановление и «после ошибок»</h3>
+              <h4 class="panel__label panel__label--gold">Что происходит сейчас</h4>
+              <p>Пропал прошлый бухгалтер, пришло письмо из ИМНС или в документах накопился хаос. Страшно снова ошибиться или услышать упрёки за запущенные папки.</p>
+              <h4 class="panel__label">Как я помогу</h4>
+              <p>Спокойно разберёмся без осуждения и нотаций: проверю текущее состояние учёта, восстановлю недостающие периоды, помогу ответить на запросы ИМНС и наведу порядок.</p>
+              <div class="hint">
+                <span class="hint__label">Ориентир по формату:</span>
+                Разовое восстановление + при желании переход на регулярное ведение
+              </div>
+              <a class="cta" href="https://t.me/tyshkos">Обсудить эту ситуацию <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+              <header class="panel__head">
+                <span class="panel__num">02</span>
+                <span class="badge">Разбор ситуации</span>
+              </header>
+              <h3 class="panel__title">Маркетплейсы WB / OZON</h3>
+              <h4 class="panel__label panel__label--gold">Что происходит сейчас</h4>
+              <p>Деньги от маркетплейса приходят не так, как ждёшь: отчёты не сходятся с выпиской, комиссии и возвраты размыты. Непонятно, сколько реально заработано и какой налог платить.</p>
+              <h4 class="panel__label">Как я помогу</h4>
+              <p>Сверю отчёты WB / OZON с банковской выпиской, разложу комиссии, логистику и возвраты, посчитаю налоговую базу и покажу, где теряются деньги.</p>
+              <div class="hint">
+                <span class="hint__label">Ориентир по формату:</span>
+                Регулярное ведение с ежемесячной сверкой отчётов
+              </div>
+              <a class="cta" href="https://t.me/tyshkos">Обсудить эту ситуацию <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+              <header class="panel__head">
+                <span class="panel__num">03</span>
+                <span class="badge">Разбор ситуации</span>
+              </header>
+              <h3 class="panel__title">Реформа ИП, ОКЭД и переход</h3>
+              <h4 class="panel__label panel__label--gold">Что происходит сейчас</h4>
+              <p>В чатах спорят про новые правила, ОКЭД и смену режима, а что делать именно тебе — непонятно. Страшно пропустить срок или выбрать невыгодный вариант.</p>
+              <h4 class="panel__label">Как я помогу</h4>
+              <p>Посмотрю твой вид деятельности и обороты, подберу подходящий режим и ОКЭД, составлю пошаговый план перехода со сроками и подготовлю нужные заявления.</p>
+              <div class="hint">
+                <span class="hint__label">Ориентир по формату:</span>
+                Разовый план перехода + сопровождение на время перехода
+              </div>
+              <a class="cta" href="https://t.me/tyshkos">Обсудить эту ситуацию <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+              <header class="panel__head">
+                <span class="panel__num">04</span>
+                <span class="badge">Разбор ситуации</span>
+              </header>
+              <h3 class="panel__title">Бизнес с наймом, IT / ПВТ и ВЭД</h3>
+              <h4 class="panel__label panel__label--gold">Что происходит сейчас</h4>
+              <p>Появились сотрудники, валютные платежи или зарубежные заказчики — учёт усложнился, а ошибки в кадрах и валютных операциях стоят дорого.</p>
+              <h4 class="panel__label">Как я помогу</h4>
+              <p>Возьму на себя бухучёт ООО и ЧУП, зарплату и кадровые документы, валютные операции и отчётность для IT-компаний и резидентов ПВТ.</p>
+              <div class="hint">
+                <span class="hint__label">Ориентир по формату:</span>
+                Регулярное ведение, цена зависит от числа сотрудников и операций
+              </div>
+              <a class="cta" href="https://t.me/tyshkos">Обсудить эту ситуацию <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
+              <header class="panel__head">
+                <span class="panel__num">05</span>
+                <span class="badge">Разбор ситуации</span>
+              </header>
+              <h3 class="panel__title">Разовая задача или вопрос</h3>
+              <h4 class="panel__label panel__label--gold">Что происходит сейчас</h4>
+              <p>Нужно не вести учёт целый год, а решить одну задачу: проверить отчёт, ответить на письмо из налоговой или разобраться с одним вопросом.</p>
+              <h4 class="panel__label">Как я помогу</h4>
+              <p>Разберу задачу, скажу, что делать, и при необходимости подготовлю документы. Без обязательств продолжать сотрудничество.</p>
+              <div class="hint">
+                <span class="hint__label">Ориентир по формату:</span>
+                Разовая консультация или проверка, цена — после оценки объёма
+              </div>
+              <a class="cta" href="https://t.me/tyshkos">Обсудить эту ситуацию <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="situation situation--mirror principles" id="principles" aria-labelledby="principles-title">
+      <div class="situation__inner">
+        <h2 class="situation__title" id="principles-title">4 правила моей работы</h2>
+        <p class="situation__lead">Чтобы вы заранее знали, как мы будем общаться и за что вы платите.</p>
+
+        <div class="rules">
+          <article class="rule rule--wide" data-reveal-order="3" data-reveal-from="left">
+            <header class="rule__head"><span class="rule__num">01</span><span class="rule__line" aria-hidden="true"></span></header>
+            <h3 class="rule__title">Вы занимаетесь делом, а не декларациями</h3>
+            <p>Беру на себя первичку, сверки по маркетплейсам, налоги, кадры и календарь отчётности. Вам не нужно держать в голове даты платежей — я сама заранее напомню, что и когда нужно.</p>
+          </article>
+          <article class="rule rule--dark" data-reveal-order="1" data-reveal-from="right">
+            <header class="rule__head"><span class="rule__num">02</span><span class="rule__line" aria-hidden="true"></span></header>
+            <h3 class="rule__title">Сроки под контролем — никаких авралов</h3>
+            <p>Всё считается и сдаётся заранее, чтобы вы не платили пени и не вздрагивали от писем из ИМНС в последний день.</p>
+          </article>
+          <article class="rule rule--gold" data-reveal-order="4" data-reveal-from="left">
+            <header class="rule__head"><span class="rule__num">03</span><span class="rule__line" aria-hidden="true"></span></header>
+            <h3 class="rule__title">Понятная сумма до старта — без сюрпризов в счёте</h3>
+            <p>Сначала смотрю реальный объём документов и задачу, затем называю точную цену и состав работ. Никаких доплат «задним числом».</p>
+          </article>
+          <article class="rule rule--wide" data-reveal-order="2" data-reveal-from="right">
+            <header class="rule__head"><span class="rule__num">04</span><span class="rule__line" aria-hidden="true"></span></header>
+            <h3 class="rule__title">На связи в тот же день — по-человечески и без нотаций</h3>
+            <p>Отвечаю в день обращения и перевожу с бухгалтерского на обычный язык. Даже если в папках сейчас полный хаос или пропал прошлый бухгалтер — спокойно наведём порядок без упрёков.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="situation start" id="start" aria-labelledby="start-title">
+      <div class="situation__inner">
+        <h2 class="situation__title" id="start-title">Как строится старт</h2>
+
+        <ol class="steps">
+          <li class="step">
+            <h3 class="step__head">
+              <button class="step__btn" type="button" id="step-btn-1" aria-expanded="true" aria-controls="step-1">
+                <span class="step__num">01</span>
+                <span class="step__title">Короткое описание задачи</span>
+                <span class="step__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+          </li>
+          <li class="step">
+            <h3 class="step__head">
+              <button class="step__btn" type="button" id="step-btn-2" aria-expanded="false" aria-controls="step-2">
+                <span class="step__num">02</span>
+                <span class="step__title">Оценка объёма и точная цена</span>
+                <span class="step__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+          </li>
+          <li class="step">
+            <h3 class="step__head">
+              <button class="step__btn" type="button" id="step-btn-3" aria-expanded="false" aria-controls="step-3">
+                <span class="step__num">03</span>
+                <span class="step__title">Спокойная работа</span>
+                <span class="step__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+          </li>
+        </ol>
+
+        <div class="builder">
+          <div class="builder__col builder__col--left">
+            <div class="builder__stage" id="builder-stage-left">
+              <div class="builder__views">
+                <p class="builder__view step__text" id="step-1" role="region" aria-labelledby="step-btn-1">Вы пишете в Telegram или звоните — я отвечаю в тот же день и задаю пару уточняющих вопросов.</p>
+                <p class="builder__view step__text" id="step-2" role="region" aria-labelledby="step-btn-2" hidden>Смотрю реальный объём документов и заранее называю точную стоимость и что в неё входит.</p>
+                <p class="builder__view step__text" id="step-3" role="region" aria-labelledby="step-btn-3" hidden>Фиксируем условия, и я забираю цифры, сверки и календарь сроков на себя.</p>
+              </div>
+              <form class="builder__form" id="builder" onsubmit="return false">
+            <h3 class="builder__title">Собрать сообщение в Telegram</h3>
+            <p class="builder__lead">Выберите формат и задачу — текст справа обновится сам.</p>
+
+            <fieldset class="field">
+              <legend class="field__label">Формат бизнеса:</legend>
+              <div class="chips">
+              <label class="chip"><input type="radio" name="format" value="ИП" checked /><span>ИП</span></label>
+              <label class="chip"><input type="radio" name="format" value="ООО / ЧУП" /><span>ООО / ЧУП</span></label>
+              <label class="chip"><input type="radio" name="format" value="селлер WB/OZON" /><span>Селлер WB/OZON</span></label>
+              <label class="chip"><input type="radio" name="format" value="IT / ВЭД" /><span>IT / ВЭД</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field__label">Задача:</legend>
+              <div class="chips">
+              <label class="chip"><input type="radio" name="task" value="восстановление учёта / письмо ИМНС" checked /><span>Восстановление / ИМНС</span></label>
+              <label class="chip"><input type="radio" name="task" value="учёт по маркетплейсам WB / OZON" /><span>WB / OZON</span></label>
+              <label class="chip"><input type="radio" name="task" value="ОКЭД и переход" /><span>ОКЭД и переход</span></label>
+              <label class="chip"><input type="radio" name="task" value="ведение учёта и найм" /><span>Ведение и найм</span></label>
+              <label class="chip"><input type="radio" name="task" value="разовый вопрос" /><span>Разовый вопрос</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label class="field__label" for="note">Короткий комментарий (необязательно):</label>
+              <input class="note" id="note" type="text" maxlength="200" placeholder="Например: нужно сверить 3 квартал или пришло уведомление..." autocomplete="off" />
+            </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="builder__col builder__col--right">
+            <div class="builder__stage" id="builder-stage-right">
+          <div class="msg builder__view builder__view--msg" id="step-msg-panel" role="region" aria-label="Сообщение в Telegram">
+            <div class="msg__head">
+              <label class="msg__label" for="msg">Готовое сообщение</label>
+              <span class="msg__hint">Можно править</span>
+            </div>
+            <textarea class="msg__text" id="msg" rows="5"></textarea>
+            <a class="btn-gold" id="tg" href="https://t.me/tyshkos" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 3.6 2.8 11c-1.3.5-1.3 1.3-.2 1.6l4.9 1.5 1.9 5.8c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.8-.8L23 5.2c.3-1.3-.5-1.9-1.1-1.6ZM9 13.5l9.3-5.9c.4-.3.8-.1.5.2l-7.7 7-.3 3.2L9 13.5Z"/></svg>
+              Отправить в Telegram
+            </a>
+            <button class="btn-ghost" id="copy" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M8 8h11v13H8zM5 16H4V3h11v1"/></svg>
+              <span id="copy-label">Скопировать текст</span>
+            </button>
+          </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="situation situation--mirror faq" id="faq" aria-labelledby="faq-title">
+      <div class="situation__inner">
+        <h2 class="situation__title" id="faq-title">Частые вопросы</h2>
+
+        <div class="faq__list">
+          <div class="qa is-open" data-faq-item>
+            <button class="qa__q" type="button" id="faq-q-1" aria-expanded="true" aria-controls="faq-a-1">
+              <span class="qa__q-text">Сколько стоит?</span>
+              <span class="qa__icon" aria-hidden="true"></span>
+            </button>
+            <div class="qa__collapse" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+              <div class="qa__collapse-inner">
+                <p class="qa__a">Стоимость зависит от объёма документов, системы налогообложения и задачи. Точную сумму и что в неё входит я называю после короткого разбора — до старта работы, без скрытых доплат.</p>
+              </div>
+            </div>
+          </div>
+          <div class="qa" data-faq-item>
+            <button class="qa__q" type="button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2">
+              <span class="qa__q-text">Мне нужна только разовая помощь</span>
+              <span class="qa__icon" aria-hidden="true"></span>
+            </button>
+            <div class="qa__collapse" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
+              <div class="qa__collapse-inner">
+                <p class="qa__a">Без проблем. Можно обратиться за одной консультацией, проверкой ОКЭД или закрытием ИП — без договора на годовое ведение.</p>
+              </div>
+            </div>
+          </div>
+          <div class="qa" data-faq-item>
+            <button class="qa__q" type="button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3">
+              <span class="qa__q-text">А если в документах сейчас полный бардак?</span>
+              <span class="qa__icon" aria-hidden="true"></span>
+            </button>
+            <div class="qa__collapse" id="faq-a-3" role="region" aria-labelledby="faq-q-3">
+              <div class="qa__collapse-inner">
+                <p class="qa__a">Это частая рабочая ситуация. Я не осуждаю и не читаю нотаций — просто спокойно разбираем документы, восстанавливаем недостающее и наводим порядок шаг за шагом.</p>
+              </div>
+            </div>
+          </div>
+          <div class="qa" data-faq-item>
+            <button class="qa__q" type="button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4">
+              <span class="qa__q-text">Вы работаете только в Минске?</span>
+              <span class="qa__icon" aria-hidden="true"></span>
+            </button>
+            <div class="qa__collapse" id="faq-a-4" role="region" aria-labelledby="faq-q-4">
+              <div class="qa__collapse-inner">
+                <p class="qa__a">Работаю дистанционно по всей Беларуси. При необходимости возможна встреча в Минске (ул. Маяковского, 111).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+    </main>
+
+    <footer class="footer" id="contacts" data-reveal-footer>
+      <div class="footer__photo" aria-hidden="true"></div>
+      <div class="situation__inner footer__inner">
+        <div class="footer__top">
+          <div class="footer__main">
+            <div class="footer__brand">
+              <picture>
+                <source type="image/webp" srcset="assets/logo.webp" />
+                <img class="footer__logo" src="assets/logo-100.png" alt="" width="40" height="40" decoding="async" />
+              </picture>
+              <div>
+                <p class="footer__name">Светлана Тушко</p>
+                <p class="footer__role">Бухгалтер для ИП и малого бизнеса</p>
+              </div>
+            </div>
+            <ul class="footer__contacts">
+              <li><a href="tel:+375296232291">+375 (29) 623-22-91</a></li>
+              <li><a href="mailto:tyshko.s@gmail.com">tyshko.s@gmail.com</a></li>
+              <li><a href="https://t.me/tyshkos" target="_blank" rel="noopener">@tyshkos</a></li>
+              <li>
+                <a href="vizitka.html" target="_blank" rel="noopener noreferrer">Цифровая визитка (QR)</a>
+              </li>
+            </ul>
+          </div>
+          <a class="footer__vcf btn-gold" href="assets/svetlana-tushko.vcf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>
+            Сохранить контакт (.vcf)
+          </a>
+        </div>
+        <ul class="footer__facts">
+          <li>С 2017 года</li>
+          <li>УНП 192815050</li>
+          <li>Ответ в тот же день</li>
+          <li>Цена после оценки объёма до старта</li>
+        </ul>
+        <div class="footer__bottom">
+          <p>ИП Тушко Светлана Александровна · УНП 192815050 · Минск, ул. Маяковского, 111 / дистанционно по РБ</p>
+          <p>Регистрация с 15.05.2017</p>
+        </div>
+      </div>
+    </footer>
+    <script src="situation.js?v=static-hex" defer></script>
+  </body>
+</html>
