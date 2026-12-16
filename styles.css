@@ -2056,6 +2056,40 @@ a {
   color: var(--gold);
 }
 
+.footer__contacts .footer__qr-wrap::before {
+  content: none;
+  margin: 0;
+}
+
+.footer__qr {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  text-decoration: none;
+  color: rgb(212 229 212 / 0.92);
+}
+
+.footer__qr:hover {
+  color: var(--gold);
+}
+
+.footer__qr img {
+  display: block;
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  background: #fff;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.footer__qr-caption {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
 .footer__vcf {
   width: auto;
   flex: none;
