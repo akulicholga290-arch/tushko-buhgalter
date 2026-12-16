@@ -123,6 +123,7 @@ body {
   -webkit-backdrop-filter: blur(4.9px);
   text-decoration: none;
   pointer-events: auto;
+  z-index: 2;
   transition: transform 0.15s ease, filter 0.15s ease;
 }
 
@@ -218,9 +219,29 @@ body {
   --icon-h: 23;
 }
 
+.card__email-line {
+  left: calc(var(--u) * 44);
+  top: calc(var(--u) * 748);
+  width: calc(var(--u) * 343);
+  margin: 0;
+  font: 500 calc(var(--u) * 12) / 1.35 "Manrope", sans-serif;
+  text-align: center;
+  z-index: 3;
+}
+
+.card__email-line a {
+  color: #1e3f2c;
+  word-break: break-all;
+}
+
+.card__email-alt {
+  color: var(--muted);
+  font-weight: 400;
+}
+
 .card__vcf {
   left: calc(var(--u) * 44);
-  top: calc(var(--u) * 758);
+  top: calc(var(--u) * 772);
   width: calc(var(--u) * 343);
   font: 500 calc(var(--u) * 13) / 1.2 "Manrope", sans-serif;
   letter-spacing: calc(var(--u) * -0.4);
@@ -232,7 +253,7 @@ body {
 
 .card__slogan {
   left: calc(var(--u) * 44);
-  top: calc(var(--u) * 792);
+  top: calc(var(--u) * 806);
   width: calc(var(--u) * 343);
   font: 400 calc(var(--u) * 14) / 0.96 "Manrope", sans-serif;
   letter-spacing: calc(var(--u) * -0.56);
